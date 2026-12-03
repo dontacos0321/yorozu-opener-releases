@@ -1,12 +1,12 @@
 {
- "version": "1.7.12",
- "notes": "ZIPの中の写真も ← → で送れるように(エクスプローラーから開いた場合も)。写真の左右に < > ボタンと何枚目かの表示。",
+ "version": "1.7.13",
+ "notes": "ZIPの写真送りを強化(7-Zip・Lhaplusなどの一時フォルダ、名前とサイズで元のZIPを探す)。右上にバージョン表示。",
  "amd64": {
-  "url": "https://raw.githubusercontent.com/dontacos0321/yorozu-opener-releases/main/app/YorozuOpener_1.7.12.zip",
-  "sha256": "8b505875935e52a8b108c2ec79d00c1aab97c3f81a250115fe8e95bccc39e388"
+  "url": "https://raw.githubusercontent.com/dontacos0321/yorozu-opener-releases/main/app/YorozuOpener_1.7.13.zip",
+  "sha256": "913a37f0d67843386fdf8a654031aacbbced1db3ce8db87272e894776ae4fead"
  },
  "arm64": {
-  "url": "https://raw.githubusercontent.com/dontacos0321/yorozu-opener-releases/main/app/YorozuOpener_1.7.12.zip",
-  "sha256": "8b505875935e52a8b108c2ec79d00c1aab97c3f81a250115fe8e95bccc39e388"
+  "url": "https://raw.githubusercontent.com/dontacos0321/yorozu-opener-releases/main/app/YorozuOpener_1.7.13.zip",
+  "sha256": "913a37f0d67843386fdf8a654031aacbbced1db3ce8db87272e894776ae4fead"
  }
 }
