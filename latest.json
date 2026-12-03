@@ -1,12 +1,12 @@
 {
- "version": "1.7.11",
- "notes": "回転・反転・自動補正を押しても右の欄が出ず、ボタンも動かないように。切り抜きの枠は辺のどこでもつかめるように。",
+ "version": "1.7.12",
+ "notes": "ZIPの中の写真も ← → で送れるように(エクスプローラーから開いた場合も)。写真の左右に < > ボタンと何枚目かの表示。",
  "amd64": {
-  "url": "https://raw.githubusercontent.com/dontacos0321/yorozu-opener-releases/main/app/YorozuOpener_1.7.11.zip",
-  "sha256": "4f31c017b2c4a5c1380e73eedac4648b085c2f21e8c56a23ec2690dd67b59f2a"
+  "url": "https://raw.githubusercontent.com/dontacos0321/yorozu-opener-releases/main/app/YorozuOpener_1.7.12.zip",
+  "sha256": "8b505875935e52a8b108c2ec79d00c1aab97c3f81a250115fe8e95bccc39e388"
  },
  "arm64": {
-  "url": "https://raw.githubusercontent.com/dontacos0321/yorozu-opener-releases/main/app/YorozuOpener_1.7.11.zip",
-  "sha256": "4f31c017b2c4a5c1380e73eedac4648b085c2f21e8c56a23ec2690dd67b59f2a"
+  "url": "https://raw.githubusercontent.com/dontacos0321/yorozu-opener-releases/main/app/YorozuOpener_1.7.12.zip",
+  "sha256": "8b505875935e52a8b108c2ec79d00c1aab97c3f81a250115fe8e95bccc39e388"
  }
 }
